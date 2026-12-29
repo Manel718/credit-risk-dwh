@@ -1,0 +1,10 @@
+name: credit_dwh
+version: "1.0.0"
+profile: credit_dwh
+model-paths: ["models"]
+
+models:
+ credit_dwh:
+  staging:
+   +materialized: view
+   +schema: staging

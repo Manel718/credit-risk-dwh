@@ -1,0 +1,12 @@
+credit_dwh:
+ target: dev
+ outputs:
+  dev:
+   type: postgres
+   host: warehouse
+   port: 5432
+   user: dwh 
+   password: dwh
+   dbname: credit_dwh
+   schema: public
+   threads: 2
