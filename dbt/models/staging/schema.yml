@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_credit_monthly
+    columns:
+      - name: client_id
+        data_tests:
+          - not_null
+      - name: month
+        data_tests:
+          - not_null
+      - name: education 
+        data_tests:
+          - accepted_values:
+             arguments:
+              values: [1,2,3,4]
+      - name: marriage
+        data_tests:
+          - accepted_values:
+             arguments:
+              values: [1,2,3]
+      - name: delay_months
+        data_tests:
+          - accepted_values:
+             arguments:
+              values: [0,1,2,3,4,5,6,7,8]
